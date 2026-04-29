@@ -1,0 +1,16 @@
+[package]
+name = "biom-tree-filter"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = "4.6.1"
+env_logger = "0.11"
+hdf5 = { package = "hdf5-metno", version = "0.10", features = ["static", "zlib"] }
+log = "0.4"
+newick = "0.11"
+rayon = "1.10"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
